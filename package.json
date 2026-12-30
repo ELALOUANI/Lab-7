@@ -1,0 +1,17 @@
+{
+  "name": "lab-7-jwt-auth",
+  "version": "1.0.0",
+  "description": "API Express pour pratiquer l'authentification et l'autorisation avec JWT",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.3"
+  }
+}
